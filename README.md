@@ -129,6 +129,7 @@ Region di lab ini diisi dinamis per instance, jadi cocokkan dengan halaman lab-m
 | GSP338 | Monitor and Log with Google Cloud Observability: Challenge Lab | [gsp338.sh](gsp338.sh) | [docs/gsp338.md](docs/gsp338.md) | Fix (gsp338_fix.sh) terpakai di lab sungguhan: Task 3 filter regex + Task 4 /0 → hijau; gsp338.sh penuh belum diuji sekali jalan | 2026-09-08 |
 | ARC131 | Using the Google Cloud Speech API: Challenge Lab | [arc131.sh](arc131.sh) | [docs/arc131.md](docs/arc131.md) | Terverifikasi 100/100, tapi checkpoint API key butuh key ber-restriction (lihat runbook); Task 2-3 otomatis penuh | 2026-08-21 |
 | ARC112 | Deploy and Manage Applications on Google App Engine: Challenge Lab | [arc112.sh](arc112.sh) | [docs/arc112.md](docs/arc112.md) | Terverifikasi, skor 100/100 (us-east4), dua fase; kerjanya di VM lab-setup lewat SSH | 2026-08-21 |
+| GSP094 | Publish and Subscribe to Messages in Pub/Sub Using Python | [gsp094.sh](gsp094.sh) | [docs/gsp094.md](docs/gsp094.md) | Belum diuji di lab instance sungguhan | - |
 | GSP095 | Pub/Sub: Qwik Start - Command Line | [gsp095.sh](gsp095.sh) | [docs/gsp095.md](docs/gsp095.md) | Terverifikasi, skor 100/100 sekali jalan; revisi idempotensi belum diuji ulang | 2026-08-21 |
 | GSP096 | Pub/Sub: Qwik Start - Console | [gsp096.sh](gsp096.sh) | [docs/gsp096.md](docs/gsp096.md) | Terverifikasi, skor 100/100 sekali jalan | 2026-10-27 |
 | GSP401 | Cloud Scheduler: Qwik Start | [gsp401.sh](gsp401.sh) | [docs/gsp401.md](docs/gsp401.md) | Terverifikasi, skor 100/100 (10/10 pts) sekali jalan | 2026-10-27 |
