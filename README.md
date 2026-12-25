@@ -134,6 +134,7 @@ Region di lab ini diisi dinamis per instance, jadi cocokkan dengan halaman lab-m
 | GSP096 | Manage Pub/Sub in the Google Cloud Console | [gsp096.sh](gsp096.sh) | [docs/gsp096.md](docs/gsp096.md) | Terverifikasi, skor 100/100 sekali jalan | 2026-12-26 |
 | GSP097 | Extract Entities Using the Cloud Natural Language API | [gsp097.sh](gsp097.sh) | [docs/gsp097.md](docs/gsp097.md) | Terverifikasi, skor 100/100 sekali jalan | 2026-12-26 |
 | GSP100 | Deploy an Application to Google Kubernetes Engine | [gsp100.sh](gsp100.sh) | [docs/gsp100.md](docs/gsp100.md) | Terverifikasi, skor 100/100 (us-central1-a); dua fase (`create` lalu `delete`) | 2026-12-26 |
+| GSP1306 | Retrieving Credentials from Secret Manager with Spring Boot | [gsp1306.sh](gsp1306.sh) | [docs/gsp1306.md](docs/gsp1306.md) | Belum diuji di lab instance sungguhan | - |
 | GSP401 | Cloud Scheduler: Qwik Start | [gsp401.sh](gsp401.sh) | [docs/gsp401.md](docs/gsp401.md) | Terverifikasi, skor 100/100 (10/10 pts) sekali jalan | 2026-10-27 |
 | GSP1089 | Cloud Run Functions: Qwik Start | [gsp1089.sh](gsp1089.sh) | - | Terverifikasi, skor 100/100; min-instances dan concurrency wajib lewat `gcloud run services update` (CPU `1000m`) | 2026-07-31 |
 | ARC104 | Build Serverless Applications with Cloud Run Functions: Challenge Lab | [arc104.sh](arc104.sh) | - | Terverifikasi, skor 100/100 sekali jalan | 2026-07-31 |
